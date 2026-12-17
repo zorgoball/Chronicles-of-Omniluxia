@@ -18,7 +18,7 @@
 		
 		highlight = {
 			scope:province = {
-				Or = {
+				OR = {
 					province_id = 5143
 					province_id = 5148
 					province_id = 5115
@@ -66,9 +66,7 @@
 			custom_tooltip = {
 				text = formable_not_pomeria_exists
 				NOT = {
-					any_country = {
-						tag = PMA
-					}				
+					exists = c:PMA
 				}
 			}
 			can_form_nation_trigger = yes

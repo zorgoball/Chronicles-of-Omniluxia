@@ -142,58 +142,58 @@ me_gardowie.8 = {
                 add_charisma = 2
             }
         p:5142 = {
-            set_owned_by = PT5
+            set_owned_by = root
         }
         p:5124 = {
-            set_owned_by = PT5
+            set_owned_by = root
         }
         p:5186 = {
-            set_owned_by = PT5
+            set_owned_by = root
         }
         p:5187 = {
-            set_owned_by = PT5
+            set_owned_by = root
         }
         p:5184 = {
-            set_owned_by = PT5
+            set_owned_by = root
         }
         p:5169 = {
-            set_owned_by = PT5
+            set_owned_by = root
         }
         p:5098 = {
-            set_owned_by = PT5
+            set_owned_by = root
         }
         p:5115 = {
-            set_owned_by = PT5
+            set_owned_by = root
         }
         p:5072 = {
-            set_owned_by = PT5
+            set_owned_by = root
         }
         p:5161 = {
-            set_owned_by = PT5
+            set_owned_by = root
         }
         p:5194 = {
-            set_owned_by = PT5
+            set_owned_by = root
         }
         p:5188 = {
-            set_owned_by = PT5
+            set_owned_by = root
         }
         p:5166 = {
-            set_owned_by = PT5
+            set_owned_by = root
         }
         p:5199 = {
-            set_owned_by = PT5
+            set_owned_by = root
         }
         p:5202 = {
-            set_owned_by = PT5
+            set_owned_by = root
         }
         p:5221 = {
-            set_owned_by = PT5
+            set_owned_by = root
         }
         p:5210 = {
-            set_owned_by = PT5
+            set_owned_by = root
         }
         p:5178 = {
-            set_owned_by = PT5
+            set_owned_by = root
         }
     }
 }

@@ -1226,7 +1226,7 @@ omni_gen_slot_apply_modifier = {
 		else_if = { limit = { var:omni_shop_slot_dispatch = flag:item_gen_silver_halfling_17 } remove_character_modifier = item_gen_silver_halfling_17_modifier add_character_modifier = { name = item_gen_silver_halfling_17_personal duration = -1 } }
 		else_if = { limit = { var:omni_shop_slot_dispatch = flag:item_gen_silver_halfling_18 } remove_character_modifier = item_gen_silver_halfling_18_modifier add_character_modifier = { name = item_gen_silver_halfling_18_personal duration = -1 } }
 		else_if = { limit = { var:omni_shop_slot_dispatch = flag:item_gen_silver_halfling_19 } remove_character_modifier = item_gen_silver_halfling_19_modifier add_character_modifier = { name = item_gen_silver_halfling_19_personal duration = -1 } }
-		else_if = { limit = { var:omni_shop_slot_dispatch = flag:item_gen_silver_halfling_20 } remove_character_modifier = item_gen_silver_halfling_20_modifier add_character_modifier = { name = item_gen_silver_halfling_20_personal duration = -1 } }
+		else_if = { limit = { var:omni_shop_slot_dispatch = flag:item_gen_silver_halfling_20 } remove_character_modifier = item_gen_silver_halfling_20_host_modifier add_character_modifier = { name = item_gen_silver_halfling_20_personal duration = -1 } }
 	}
 	else_if = { limit = { is_target_in_global_variable_list = { name = omni_gen_cult_snakefolk target = var:omni_shop_slot_dispatch } }
 		if = { limit = { var:omni_shop_slot_dispatch = flag:item_gen_snakefolk_1 } remove_character_modifier = item_gen_snakefolk_1_modifier add_character_modifier = { name = item_gen_snakefolk_1_personal duration = -1 } }

@@ -604,32 +604,37 @@ family={
 		96 = {
 			key="Kautinsa"
 			owner=PT6
-			culture = western_zerywani_2
+			culture = pomeran
 			prestige=500
+			color = 0
 		}
 		97 = {
 			key="Kautínsa"
 			owner=PT7
-			culture = western_zerywani_2
+			culture = pomeran
 			prestige=500
+			color = 0
 		}
 		98 = {
 			key="Kautinsáa"
 			owner=PT8
-				culture = western_zerywani_2
+			culture = pomeran
 			prestige=500
+			color = 0
 		}
 		99 = {
 			key="Ustavrosa"
 			owner=PT3
-			culture = western_zerywani_2
+			culture = pomeran
 			prestige=500
+			color = 0
 		}
 		100 = {
 			key="Kaitsjanii"
 			owner=NDJ
-			culture = western_zerywani_2
+			culture = pomeran
 			prestige=500
+			color = 0
 		}
 	}
 }

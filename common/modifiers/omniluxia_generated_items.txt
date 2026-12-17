@@ -1100,7 +1100,7 @@ item_gen_silver_halfling_16_modifier = { finesse = 1 archers_offensive = 0.039 a
 item_gen_silver_halfling_17_modifier = { zeal = 2 monthly_character_experience = 0.027 }
 item_gen_silver_halfling_18_modifier = { martial = 1 warelephant_offensive = 0.037 warelephant_forest_combat_bonus = 0.027 }
 item_gen_silver_halfling_19_modifier = { martial = 2 light_infantry_offensive = 0.073 light_infantry_forest_combat_bonus = 0.053 light_infantry_discipline = 0.033 }
-item_gen_silver_halfling_20_modifier = { charisma = 3 land_morale_modifier = 0.039 discipline = 0.029 }
+item_gen_silver_halfling_20_host_modifier = { charisma = 3 land_morale_modifier = 0.039 discipline = 0.029 }
 item_gen_snakefolk_1_modifier = { martial = 1 light_infantry_offensive = 0.027 }
 item_gen_snakefolk_2_modifier = { martial = 1 light_infantry_offensive = 0.029 }
 item_gen_snakefolk_3_modifier = { health = 0.01 light_infantry_defensive = 0.02 }

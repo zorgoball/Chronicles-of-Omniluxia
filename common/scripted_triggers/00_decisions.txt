@@ -10,6 +10,7 @@
 		tag = VTA
 		tag = CLT
 		tag = UKI
+		tag = PMA #Pomeria
 	}
 }
 
